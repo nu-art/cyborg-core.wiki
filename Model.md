@@ -35,4 +35,4 @@ So if you have an application and you need to wrap some logic, you can create yo
     	}
     }
 
-Next: Module Packs
+Next: [Module-Packs](https://github.com/nu-art/cyborg-core/wiki/Module-Packs)
