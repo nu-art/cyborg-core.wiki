@@ -56,4 +56,4 @@ To change some properties of the **ApplicationLauncher**, you can declare it as 
     	...
     </application>
 
-Next: 
+Next: [CyborgView](https://github.com/nu-art/cyborg-core/wiki/CyborgView)
