@@ -22,3 +22,5 @@ Note the bold texts and keep in mind:
  - Make sure you define a unique id to each of you CyborgViews.
  - In order to save your controller state make sure you set a tag to your controller. if you would like to save custom data, you'd need to override the **onSaveState** method.
 
+
+Next: [Controller](https://github.com/nu-art/cyborg-core/wiki/Controller)
