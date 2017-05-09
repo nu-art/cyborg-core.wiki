@@ -40,30 +40,30 @@ So here is an example of a storage module:
     	/**
     	 * The value set will expire 30 seconds after setting it.
     	 */
-    	public PreferenceKey<String> ExpiredString;
+    	public PreferenceKey<String> expiredString;
     
     	/**
     	 * This will be stored in the private shared preferences.
     	 */
-    	public PreferenceKey<String> PrivateString;
+    	public PreferenceKey<String> privateString;
     
     	/**
     	 * This will be a public integer.
     	 */
-    	public PreferenceKey<Integer> IntegerValue;
+    	public PreferenceKey<Integer> integerValue;
     
     	/**
     	 * Just another example to emphasis the type restriction this Architecture have.
     	 */
-    	public PreferenceKey<Long> LongValue;
+    	public PreferenceKey<Long> longValue;
     
     	@Override
     	protected void init() {
     		PreferencesModule preferences = getModule(PreferencesModule.class);
-    		ExpiredString = preferences.new StringPreference("Private - This will expire", "No Value Set", 30000, CyborgDemoPreferences.Persistent);
-    		PrivateString = preferences.new StringPreference("Private - This Key Saves String", "If I would ever need a default value it would be here with the rest of the default values I would ever use in the entire app!!!");
-    		IntegerValue = preferences.new IntegerPreference("Public - This Key Saves an int", -111, CyborgDemoPreferences.OtherStuff);
-    		LongValue = preferences.new LongPreference("Public - This Key Saves a long", -1L, CyborgDemoPreferences.OtherStuff);
+    		expiredString = preferences.new StringPreference("Private - This will expire", "No Value Set", 30000, CyborgDemoPreferences.Persistent);
+    		privateString = preferences.new StringPreference("Private - This Key Saves String", "If I would ever need a default value it would be here with the rest of the default values I would ever use in the entire app!!!");
+    		integerValue = preferences.new IntegerPreference("Public - This Key Saves an int", -111, CyborgDemoPreferences.OtherStuff);
+    		longValue = preferences.new LongPreference("Public - This Key Saves a long", -1L, CyborgDemoPreferences.OtherStuff);
     	}
     }
     
@@ -73,11 +73,11 @@ The added value that this setup gives a developer is to set and get the value of
 
 and all just by calling for example:
 
-    String value = PrivateString.get();
+    String value = privateString.get();
 
 or 
     
-    PrivateString.set("Some other value");
+    privateString.set("Some other value");
 
 
 SharedPreferences just got simpler....
