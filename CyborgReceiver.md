@@ -1,5 +1,3 @@
-# CyborgReceiver
-
 The receiver remains practically the same, you can pre-define the module type you want to work with, and once the onReceive will be called you would have access to the intent and module.
 
     public final class MyReceiver
