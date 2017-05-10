@@ -21,7 +21,7 @@ In **YourApplication** initialize Cyborg using the CyborgConfiguration object:
     	@SuppressWarnings("unchecked")
     	public void onCreate() {
     		super.onCreate();
-    		// If you plan on using your custom Launching Activity.
+    		// If you plan on using your OWN CUSTOM Launching Activity.
     		CyborgBuilder.startCyborg(new CyborgConfiguration(this));
     
     		// Providing the first layout to preset once the application launches.
