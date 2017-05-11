@@ -5,7 +5,7 @@ While using Cyborg, you will NOT use fragments (unless it came from an SDK), ins
 
 
     <?xml version="1.0" encoding="utf-8"?>
-    <com.nu.art.software.cyborg.core.CyborgView
+    <com.nu.art.cyborg.core.CyborgView
         xmlns:android="http://schemas.android.com/apk/res/android" 
         xmlns:cyborg="http://schemas.android.com/apk/res-auto"
         android:layout_width="match_parent"
