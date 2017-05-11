@@ -1,4 +1,4 @@
-# Creating Screen Layouts (Activity layout)
+## Creating Controller Layout
 While using Cyborg, you will NOT use fragments (unless it came from an SDK), instead your layout will look somewhat like this:
 
 (You could always two CyborgViews in any ViewGroup)
