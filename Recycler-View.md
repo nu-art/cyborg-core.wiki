@@ -1,6 +1,8 @@
 So... before you read on, how many line of code would you need to make a multi item type recycler view in pure Android?
 
-[Maybe watch the video tutorial?](https://youtu.be/F8ftkh45eBA)
+[Maybe watch the video tutorial](https://youtu.be/F8ftkh45eBA)
+
+[Check out the tutorial project](https://github.com/nu-art/cyborg-video-demo/tree/master/_tutorials/007-recycler/recycler)
 
 This is with [Cyborg](https://github.com/nu-art/cyborg-video-demo/blob/master/_tutorials/007-recycler/recycler/src/main/java/com/nu/art/cyborg/tutorial/recycler/Controller_Recycler.java):
 
