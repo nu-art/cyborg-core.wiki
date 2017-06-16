@@ -1,5 +1,7 @@
 ## Application Object
 
+[Maybe watch the video tutorial?](https://youtu.be/-JHfkfY8XUI)
+
 We'll start by declaring your custom Application object, and initializing Cyborg in the Application object's onCreate.
 Declare your application in your manifest.xml:
 
