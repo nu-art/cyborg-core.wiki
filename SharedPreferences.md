@@ -1,7 +1,9 @@
 So here is an example of a storage module:
 
 [Watch the video tutorial](https://youtu.be/McaOy9z9G7k)
+
 [Check out the tutorial project](https://github.com/nu-art/cyborg-video-demo/tree/master/_tutorials/005-shared-preferences/shared-preferences)
+
 
 (NOTE: All of the preferences members MUST be in a module, why...? read my Cyborg best practices.)
 
