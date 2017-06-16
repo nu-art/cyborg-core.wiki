@@ -1,5 +1,7 @@
 So here is an example of a storage module:
 
+[Maybe watch the video tutorial?](https://youtu.be/McaOy9z9G7k)
+
 (NOTE: All of the preferences members MUST be in a module, why...? read my Cyborg best practices.)
 
     @ModuleDescriptor
