@@ -2,6 +2,8 @@ Most problematic issue in Android is the Model management, the lack in the abili
 
 [Maybe watch the video tutorial?](https://youtu.be/qh7ddVq1Rr4)
 
+[Check out the tutorial project](https://github.com/nu-art/cyborg-video-demo/tree/master/_tutorials/003-module-basics/module-basics)
+
 If you had ever tried to use some feature of Android like: track the location of the device, catch networks drop events, develop a Bluetooth or NFC based application, integrate ads, use JNI libs, use Google analytics and anything else you might consider, together with the vast versions of Android, you'll find out that this requires a lot of configuration and is not trivial also for experienced developers but especially for beginners, and this is where the Modules come in...
 
 Modules encapsulate the problematic logic and provide a consistent API for you to use hiding all the possible overhead from you and can be accessed from ANYWHERE in the code.
