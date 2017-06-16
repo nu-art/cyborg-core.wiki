@@ -1,6 +1,8 @@
 ## Application Object
 
-[Maybe watch the video tutorial?](https://youtu.be/-JHfkfY8XUI)
+[Watch the video tutorial](https://youtu.be/-JHfkfY8XUI)
+
+[Check out the tutorial project](https://github.com/nu-art/cyborg-video-demo/tree/master/_tutorials/001-hello-world/hello-world)
 
 We'll start by declaring your custom Application object, and initializing Cyborg in the Application object's onCreate.
 Declare your application in your manifest.xml:
