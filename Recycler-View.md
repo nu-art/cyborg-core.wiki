@@ -1,6 +1,8 @@
 So... before you read on, how many line of code would you need to make a multi item type recycler view in pure Android?
 
-This is with Cyborg:
+[Maybe watch the tutorial?](https://youtu.be/F8ftkh45eBA)
+
+This is with [Cyborg](https://github.com/nu-art/cyborg-video-demo/blob/master/_tutorials/007-recycler/recycler/src/main/java/com/nu/art/cyborg/tutorial/recycler/Controller_Recycler.java):
 
     public class Controller_Recycler
     		extends CyborgController {
@@ -144,9 +146,9 @@ This is with Cyborg:
     	}
     }
 
-So how doe sit work:
+So how does sit work:
  - CyborgAdapter is the entity that renders the items on screen so the parameters are the activity bridge, and a list of ItemRenderers, that define how to render each item type.
-
+[Cyborg](https://github.com/nu-art/cyborg-video-demo/blob/master/_tutorials/007-recycler/recycler/src/main/java/com/nu/art/cyborg/tutorial/recycler/Controller_Recycler.java)
  - DataModel is the entity that holds all the items that will be rendered in the list, bounded by the type defined in the generic parameter, in the above case Number.
 
 NOTE: Item types and ItemRenderer type **MUST** be in the same orderer in the above example Integer.class and IntegerRenderer.class are first, and the rest follows... again... **MUST**!!
