@@ -9,32 +9,32 @@ If you had ever tried to use some feature of Android like: track the location of
 Modules encapsulate the problematic logic and provide a consistent API for you to use hiding all the possible overhead from you and can be accessed from ANYWHERE in the code.
 
 So if you have an application and you need to wrap some logic, you can create your own Module and access it from ANY part of the code, for example:
-
-    @ModuleDescriptor
-    public class MyModule
-    		extends CyborgModule {
+```java
+@ModuleDescriptor
+public class MyModule
+  extends CyborgModule {
     
-    	private ArrayList<String> listOfStrings = new ArrayList<String>();
+  private ArrayList<String> listOfStrings = new ArrayList<String>();
     
-    	@Override
-    	protected void init() {
-    		// if your module require initialization it can be performed here
-    		listOfStrings.add("1");
-    		listOfStrings.add("2");
-    		listOfStrings.add("3");
-    	}
+  @Override
+  protected void init() {
+    // if your module require initialization it can be performed here
+    listOfStrings.add("1");
+    listOfStrings.add("2");
+    listOfStrings.add("3");
+  }
     
-    	public String getString(int index) {
-    		return listOfStrings.get(index);
-    	}
+  public String getString(int index) {
+    return listOfStrings.get(index);
+  }
     
-    	public void addString(String string) {
-    		listOfStrings.add(string);
-    	}
+  public void addString(String string) {
+    listOfStrings.add(string);
+  }
     
-    	public int getCount() {
-    		return listOfStrings.size();
-    	}
-    }
-
+  public int getCount() {
+    return listOfStrings.size();
+  }
+}
+```
 Next: [Module-Packs](https://github.com/nu-art/cyborg-core/wiki/Module-Packs)
