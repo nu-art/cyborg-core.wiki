@@ -2,19 +2,16 @@
 While using Cyborg, you will NOT use fragments (unless it came from an SDK), instead your layout will look somewhat like this:
 
 (You could always two CyborgViews in any ViewGroup)
-
-
-    <?xml version="1.0" encoding="utf-8"?>
-    <com.nu.art.cyborg.core.CyborgView
-        xmlns:android="http://schemas.android.com/apk/res/android" 
-        xmlns:cyborg="http://schemas.android.com/apk/res-auto"
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
-    
-        cyborg:controller=".MyController"
-        cyborg:tag="mytag"/>
-
-
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<com.nu.art.cyborg.core.CyborgView
+  xmlns:android="http://schemas.android.com/apk/res/android" 
+  xmlns:cyborg="http://schemas.android.com/apk/res-auto"
+  android:layout_width="match_parent"
+  android:layout_height="match_parent"
+  cyborg:controller=".MyController"
+  cyborg:tag="mytag"/>
+```
 Note the bold texts and keep in mind:
 
  - In order to fully access the advantages of Cyborg you will have to use CyborgViews instead of where you've used Fragments.
