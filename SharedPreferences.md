@@ -5,7 +5,7 @@ So here is an example of a storage module:
 [Check out the tutorial project](https://github.com/nu-art/cyborg-video-demo/tree/master/_tutorials/005-shared-preferences/shared-preferences)
 
 
-(NOTE: All of the preferences members MUST be in a module, why...? read my Cyborg best practices.)
+(NOTE: MOST of the preferences members SHOULD be in a module, why...? read my Cyborg best practices.)
 ```java
 @ModuleDescriptor
 public final class MyStorageModule
