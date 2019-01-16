@@ -1,4 +1,4 @@
-The result of the redundancy of Activities and Fragments is the **CyborgController**, in a framework with bizarre MVC, this controller provides some structure. The lifecycle of the controller matches the one of its containing Activity, and its function to intermediate between the modules and the UI views, for example:
+The result of the redundancy of Activities and Fragments is the **CyborgController** our ViewModel, in the weird Android framework with bizarre MVC, the controller provides some structure. The lifecycle of the controller matches the one of its containing Activity, and it intermediate between the modules and the UI views, for example:
 ```java
 public class InjectionExampleController
   extends CyborgController {
