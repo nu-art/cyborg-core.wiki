@@ -10,4 +10,4 @@ Meanwhile here are example projects, with and without sources respectively:
 * [Simple "Hello World"](https://github.com/nu-art/basic-cyborg-app)
 
 
-Start reading here: [Initializing-Cyborg](https://github.com/nu-art/cyborg-core/wiki/Initializing)
+Start reading here: [Initializing-Cyborg](https://github.com/nu-art/cyborg-core/wiki/Initializing-Cyborg)
