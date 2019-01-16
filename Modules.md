@@ -6,7 +6,7 @@ Most problematic issue in Android is the Model management, the lack in the abili
 
 If you had ever tried to use some feature of Android like: track the location of the device, catch networks drop events, develop a Bluetooth or NFC based application, integrate ads, use JNI libs, use Google analytics and anything else you might consider, together with the vast versions of Android, you'll find out that this requires a lot of configuration and is not trivial also for experienced developers but especially for beginners, and this is where the Modules come in...
 
-Modules encapsulate the problematic logic and provide a consistent API for you to use hiding all the possible overhead from you and can be accessed from ANYWHERE in the code.
+Modules encapsulate the problematic logic and provide a consistent API for you to use, hiding all the possible overhead and can be accessed from \*\***ANYWHERE** in the code.
 
 So if you have an application and you need to wrap some logic, you can create your own Module and access it from ANY part of the code, for example:
 ```java
@@ -38,3 +38,5 @@ public class MyModule
 }
 ```
 Next: [Module-Packs](https://github.com/nu-art/cyborg-core/wiki/Module-Packs)
+
+** Read [Best-Practices](https://github.com/nu-art/cyborg-core/wiki/Best-Practices)
