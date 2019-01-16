@@ -10,6 +10,11 @@ public class InjectionExampleController
   // Inject view and set an OnTextChangedListener.
   @ViewIdentifier(viewId = R.id.InputText, listeners = ViewListener.OnTextChangedListener)
   EditText inputText;
+
+  // Inject a Controller defined the xml, clicking on the entire controller unless intercepted within the 
+  // controller, will propagate to the onClick of this controller.
+  @ViewIdentifier(viewId = R.id.MyControllerId, listeners = ViewListener.OnClick)
+  MyController myController;
     
   // Inject view and set an OnLongClickListener and an OnClickListener.
   @ViewIdentifier(viewId = R.id.ResultTextView, listeners = {ViewListener.OnLongClick, ViewListener.OnClick})
