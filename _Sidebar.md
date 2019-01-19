@@ -1,7 +1,7 @@
 <details>
   <summary>App</summary>
-  * Initialize
-  * Hello World
+* Initialize
+* Hello World
 </details>
 
 App
