@@ -6,7 +6,7 @@ If you feel something is missing, please open an issue, we would upload an examp
 
 Meanwhile here are example projects, with and without sources respectively:
 
-* [Simple "HelloWorld" with Sources](https://github.com/nu-art/basic-cyborg-app-with-sources)
+* [Simple "Hello World" with Sources](https://github.com/nu-art/basic-cyborg-app-with-sources)
 * [Simple "Hello World"](https://github.com/nu-art/basic-cyborg-app)
 
 
