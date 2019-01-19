@@ -2,7 +2,7 @@
     * [ModulePack]()
     * [Create new App]()
     * [Migrate existing app]()
-2. [Controllers](/The-Power-of-Controllers)
+2. [Controllers](The-Power-of-Controllers)
     * [In your xml]()
     * [Add using code]()
     * [Communicate between Controllers]()
