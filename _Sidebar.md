@@ -1,6 +1,6 @@
 <details>
   <summary>App</summary>
-* Initialize
+*[Initialize](https://github.com/nu-art/cyborg-core/wiki/_Sidebar/_edit)
 * Hello World
 </details>
 
