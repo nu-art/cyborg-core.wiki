@@ -1,7 +1,9 @@
 ## Understanding Cyborg
 
-Cyborg's main goal is to simplify Android development mainly by minimizing usage of Android problematic components like Activities and Fragments,
-it is a **MVVM** framework that consist of three main scopes:
+Cyborg's goal is to simplify Android development. It achieves that mainly by minimizing usage of Android's problematic and partly useless components like Activities,
+Fragments, Services and BroadcastReceivers(This is the only real useful component).
+
+Unlike Android, Cyborg is a REAL **MVVM** framework that consist of three main components:
 
   * (**V**) Views - About the views there is not a lot to talk about except that Cyborg gives you a simpler way to manage
     custom views with custom attributes using the [AttributesSetter].
@@ -13,18 +15,15 @@ it is a **MVVM** framework that consist of three main scopes:
     and can be declared as groups in your [ModulesPack], and while functioning as groups they will become the application
     behavior. It is important to manage them correctly and keep a close eye on your subprojects, and your modules and [ModulesPack]
     dependencies throughout the project as a whole.
-.
-
-There are some derivative components:
-
-  * [EventDispatcher] - Communication between components.
-
 
 Cyborg's default Activity extends AppCompatActivity, and would most likely be the only Activity you will ever need (90% of apps).
 Cyborg comes with a variety of Modules that already expose most of Android's underline functionality that otherwise can take days to develop,
 and can allow UI behaviour that otherwise will be impossible to do with pure Android components.
 
-Cyborg provides you with a common infrastructure that is shared throughout the ENTIRE framework. All Modules and controllers have logger api
+Cyborg provides you with a common infrastructure that is shared throughout the ENTIRE framework, for example, All Modules and controllers have
+logger api, another example would be the [EventDispatcher] mechanism.
+
+
 
 
 [AttributesSetter]: advance--attributes-setter
