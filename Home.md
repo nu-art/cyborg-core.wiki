@@ -17,7 +17,7 @@ Remember, all I'm offering is the truth – nothing more.
 
 [Take the blue pill](https://scifi.stackexchange.com/questions/117779/what-happens-to-the-matrix-if-neo-takes-the-blue-pill)
 
-[Take the RED pill](core/understanding-cyborg)
+[Take the RED pill](core--understanding-cyborg)
 
 [comment]: # (There's a difference between knowing the path and walking the path)
 
