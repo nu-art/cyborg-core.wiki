@@ -11,4 +11,5 @@ There are some derivative components:
   * StackController - Which will be the heart of any app.
   * Event dispatcher - Communication between components.
   *
+
 You can define and encapsulate a collection of

@@ -6,7 +6,7 @@ Your application MUST consist of at least one ModulesPack class that you pass wh
 
 ```java
 @SuppressWarnings("unchecked")
-public class MyModulePack
+public class MyModu‰lePack
   extends ModulesPack {
     
   private MyModulePack() {
