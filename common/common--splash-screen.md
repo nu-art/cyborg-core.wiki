@@ -23,6 +23,7 @@ Add a **cyborgview_root.xml** to your layouts folder:
         cyborg:rootController="com.nu.art.cyborg.splash.ui.controllers.Controller_SplashScreen"
         cyborg:rootKeep="false"
         cyborg:tag="RootStack"
+        cyborg:rootTag="SplashScreen"
         cyborg:transition="Fade"
         cyborg:transitionDuration="400"
         />
