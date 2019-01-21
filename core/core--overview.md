@@ -12,4 +12,4 @@ If you feel something is missing, please open an issue, we would upload an examp
 Meanwhile here are example projects, with and without sources respectively:
 
 
-Start reading here: [Initializing-Cyborg](https://github.com/nu-art/cyborg-core/wiki/Initializing-Cyborg)
+Start reading here: [Understand Cyborg](core--understanding-cyborg)
