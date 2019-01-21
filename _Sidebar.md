@@ -22,4 +22,7 @@
     * [Splash Screen](common--splash-screen)
     * [Shared Preferences](common--shared-preferences)
     * [Notifications]()
+    * [Request Permissions](common--request-permissions)
+
+
 [Best practices]()
