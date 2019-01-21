@@ -2,11 +2,11 @@
 
 In most cases your application would consist of more than one **Module** that would need to be initialized, some of these modules could be packed together and be setup altogether in a **ModulesPack**. 
 
-Your application MUST consist of at least one ModulesPack class that you pass when initializing Cyborg (See [Initializing-Cyborg](https://github.com/nu-art/cyborg-core/wiki/Initializing-Cyborg))
+Your application MUST consist of at least one ModulesPack class that you pass when initializing Cyborg (See [Create new app](core--new-app))
 
 ```java
 @SuppressWarnings("unchecked")
-public class MyModu‰lePack
+public class MyModulePack
   extends ModulesPack {
     
   private MyModulePack() {
