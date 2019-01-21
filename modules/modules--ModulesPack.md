@@ -1,8 +1,10 @@
 # Module Packs
 
-In most cases your application would consist of more than one **Module** that would need to be initialized, some of these modules could be packed together and be setup altogether in a **ModulesPack**. 
+In most cases your application would consist of more than one **Module** that would need to be initialized, some of these modules could be packed together and be setup altogether in a **ModulesPack**.
 
-Your application MUST consist of at least one ModulesPack class that you pass when initializing Cyborg (See [Create new app](core--new-app))
+For example Cyborg has [BasePack](../blob/master/src/main/java/com/nu/art/cyborg/core/modules/CyborgBasePack.java) that is added with all the core functionality Modules.
+
+Your application SHOULD consist of at least one ModulesPack class that you pass when initializing Cyborg (See [Create new app](core--new-app)) if is has a state you would like to preserve of api calls to perform.
 
 ```java
 @SuppressWarnings("unchecked")
@@ -10,7 +12,7 @@ public class MyModulePack
   extends ModulesPack {
     
   private MyModulePack() {
-    super(MyModule.class);
+    super(MyModule1.class, MyModule2.class);
   }
     
   @Override
@@ -26,4 +28,5 @@ public class MyModulePack
   }
 }
 ```
-NOTE: You'd need to declare a **ModulePack** for single or multiple Modules.
+
+NOTE: Also if you'r app has a single Module, you'd still need to declare a **ModulePack**.
