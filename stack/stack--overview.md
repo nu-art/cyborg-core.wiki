@@ -22,7 +22,7 @@ We have defined the Controller_SplashScreen to be the root controller in that st
 <com.nu.art.cyborg.core.CyborgView
     android:id="@+id/Tag_RootStack_0"
     ...
-    cyborg:rootController="com.nu.art.cyborg.splash.ui.controllers.Controller_SplashScreen"
+    cyborg:rootController="com.nu.art.cyborg.tutorial.splashScreen.Controller_SplashScreen"
     ...
     />
 ```
@@ -81,7 +81,3 @@ When done configuring the stack layer builder we call the **.build()** and the c
 
     ...
 ```
-
-
-
-NEXT: [Understa]
