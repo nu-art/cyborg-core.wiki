@@ -21,7 +21,7 @@
 6. [Commons]()
     * [Splash Screen](common--splash-screen)
     * [Shared Preferences](common--shared-preferences)
-    * [Notifications](common--notificaitons)
+    * [Notifications](common--notifications)
     * [Request Permissions](common--request-permissions)
 
 
