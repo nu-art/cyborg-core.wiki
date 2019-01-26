@@ -12,11 +12,11 @@ We would use the following [Notification example] as reference.
 ### Declaration
 
 Let's analyze this [Notification_Basic] handler:
-We declare a **Notification_Basic** class which extends a **NotificationHandler**.
-We declare an interface to dispatch our notification event on.
-We declare our NotificationId.
+ * We declare a **Notification_Basic** class which extends a **NotificationHandler**.
+ * We declare an interface to dispatch our notification event on.
+ * We declare our NotificationId.
 
-**NOTE**: each NotificationHandler is meant to handle on **type** of notification. That been said it doesn't mean you cannot have multiple
+**NOTE**: Each NotificationHandler is meant to handle on **type** of notification. That been said it doesn't mean you cannot have multiple
 notification of the type, though you would need to manage the NotificationIds internally.
 
 ```java
