@@ -96,5 +96,5 @@ class Notification_Basic
 }
 ```
 
-[Notification_Basic]: (https://github.com/nu-art/cyborg-video-demo/blob/master/tutorials/006-notifications-api/notifications-api/src/main/java/com/nu/art/cyborg/tutorial/notificationsApi/Notification_Basic.java)
-[Notification example]: (https://github.com/nu-art/cyborg-video-demo/tree/master/tutorials/006-notifications-api/notifications-api)
+[Notification_Basic]: https://github.com/nu-art/cyborg-video-demo/blob/master/tutorials/006-notifications-api/notifications-api/src/main/java/com/nu/art/cyborg/tutorial/notificationsApi/Notification_Basic.java
+[Notification example]: https://github.com/nu-art/cyborg-video-demo/tree/master/tutorials/006-notifications-api/notifications-api
