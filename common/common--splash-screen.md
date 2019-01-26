@@ -80,7 +80,7 @@ public class Application_SplashScreen
 }
 ```
 
-[splash-screen]: (https://github.com/nu-art/cyborg-video-demo/tree/master/tutorials/009-common-use-cases/splash-screen)
-[cyborgview_root.xml]: (https://github.com/nu-art/cyborg-video-demo/blob/master/tutorials/009-common-use-cases/splash-screen/src/main/res/layout/cyborgview__root.xml)
-[Controller_SplashScreen.java]: (https://github.com/nu-art/cyborg-video-demo/blob/master/tutorials/009-common-use-cases/splash-screen/src/main/java/com/nu/art/cyborg/tutorial/splashScreen/Controller_SplashScreen.java)
-[Controller_Homepage.java]: (https://github.com/nu-art/cyborg-video-demo/blob/master/tutorials/009-common-use-cases/splash-screen/src/main/java/com/nu/art/cyborg/tutorial/splashScreen/Controller_Homepage.java)
+[splash-screen]: https://github.com/nu-art/cyborg-video-demo/tree/master/tutorials/009-common-use-cases/splash-screen
+[cyborgview_root.xml]: https://github.com/nu-art/cyborg-video-demo/blob/master/tutorials/009-common-use-cases/splash-screen/src/main/res/layout/cyborgview__root.xml
+[Controller_SplashScreen.java]: https://github.com/nu-art/cyborg-video-demo/blob/master/tutorials/009-common-use-cases/splash-screen/src/main/java/com/nu/art/cyborg/tutorial/splashScreen/Controller_SplashScreen.java
+[Controller_Homepage.java]: https://github.com/nu-art/cyborg-video-demo/blob/master/tutorials/009-common-use-cases/splash-screen/src/main/java/com/nu/art/cyborg/tutorial/splashScreen/Controller_Homepage.java

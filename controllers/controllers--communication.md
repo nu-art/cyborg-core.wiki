@@ -25,4 +25,4 @@ Let's talk a look at this [complex yet unrealistic example]:
 You should run the example, and look at the code.. it would make much more sense then!
 
 
-[complex yet unrealistic example]: (https://github.com/nu-art/cyborg-video-demo/tree/master/tutorials/002-controllers/controller-communication)
+[complex yet unrealistic example]: https://github.com/nu-art/cyborg-video-demo/tree/master/tutorials/002-controllers/controller-communication
