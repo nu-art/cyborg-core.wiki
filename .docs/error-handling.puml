@@ -1,0 +1,14 @@
+@startuml
+scale 350 width
+(Start) -> (A):OK
+(A) -> (B):OK
+(A) -down-> (_A): FAILED
+(B) -> (C):OK
+(B) -down-> (_B): FAILED
+(_A) -left-> (Start)
+(_B) -left-> (Start)
+
+
+
+
+@enduml
