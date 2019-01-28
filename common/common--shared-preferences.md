@@ -1,73 +1,128 @@
-So here is an example of a local storage module:
+# "Shared Preferences"
 
-(NOTE: MOST of the preferences members SHOULD be in a module, why...? read my Cyborg best practices.)
+So after years and years of using the crappy API of Android SharedPreferences, I have encountered a situation where saving
+a large entry of 5mb causes a deadlock, and the thread calling the apply method would die along with any other thread calling
+it in the future..
+
+So I have just implemented a pure Java [local-storage] solution:
+
+We will look into [this example]:
+**NOTE:** MOST of the preferences members SHOULD be in a module, why...? read Cyborg's [Best Practices]
+
+The default storage folder is set in CyborgBasePack, we could however define an extra storage group that would be saved outside
+the scope of the app folder, but managing it and the permissions is up to us!!
+
+**NOTE:** If we would want to manipulate the PreferencesModule we would need to define declare our ModulePack Would be using it!!
+
+Then in the init callback we define a new group and pass a file path that would be in stored on the sdcard
+
 ```java
-@ModuleDescriptor
-public final class MyStorageModule
-	extends CyborgModule {
+@SuppressWarnings("unchecked")
+public class BasicModulePack
+	extends ModulesPack {
 
-	/**
-	 * @author TacB0sS
-	 */
-	public enum CyborgDemoPreferences {
-		Persistent("STAM"),
-		Private("Harti"),
-		OtherStuff("Barti"),;
+	private static final Class[] ModuleClasses = {
+		PreferencesModule.class,
+		TestPrefsModule.class
+	};
 
-		public final String storageGroup;
-
-		CyborgDemoPreferences(String name) {
-			this.storageGroup = name;
-		}
+	BasicModulePack() {
+		super(ModuleClasses);
 	}
-
-	/**
-	 * The value set will expire 30 seconds after setting it.
-	 */
-	public StringPreference expiredString;
-
-	/**
-	 * This will be stored in the private shared preferences.
-	 */
-	public StringPreference privateString;
-
-	/**
-	 * This will be stored in the private shared preferences.
-	 */
-	public StringPreference uuidString = new StringPreference("uuid", "No Value Set").setExpires(30000)
-	                                                                                 .setStorageGroup(CyborgDemoPreferences.Persistent.storageGroup);
-
-	/**
-	 * This will be a public integer.
-	 */
-	public IntegerPreference integerValue;
-
-	/**
-	 * Just another example to emphasis the type restriction this Architecture have.
-	 */
-	public LongPreference longValue;
 
 	@Override
 	protected void init() {
-		expiredString = new StringPreference("Private - This will expire", "No Value Set").setExpires(30000)
-		                                                                                  .setStorageGroup(CyborgDemoPreferences.Persistent.storageGroup);
-		privateString = new StringPreference("Private - This Key Saves String", "If I would ever need a default value it would be here with the rest of the default values I would ever use in the entire app!!!");
-		integerValue = new IntegerPreference("Public - This Key Saves an int", -111).setStorageGroup(CyborgDemoPreferences.OtherStuff.storageGroup);
-		longValue = new LongPreference("Public - This Key Saves a long", -1L).setStorageGroup(CyborgDemoPreferences.OtherStuff.storageGroup);
+    	getModule(PreferencesModule.class).defineGroup("external", new File(Environment.getExternalStorageDirectory(), "external.json"));
+	}
+}
+```
+
+# Using the preferences
+
+```java
+public class TestPrefsModule
+	extends CyborgModule {
+
+	private IntegerPreference integer = new IntegerPreference("integer", -10);
+
+	private StringPreference string = new StringPreference("string", "we have no value").setStorageGroup("my-new-storage");
+
+	private BooleanPreference bool = new BooleanPreference("bool", false).setExpires(DateTimeTools.Minute);
+
+	@Override
+	protected void init() {
+		getModule(PreferencesModule.class).dropPreferences("my-new-storage");
+
+		//		string.set(30);
+	}
+
+	public void updateBool(boolean bool) {
+		this.bool.set(bool);
+		this.bool.get();
+	}
+
+	public void updateInteger(int integer) {
+		this.integer.set(integer);
+	}
+
+	public int getInteger() {
+		return this.integer.get();
 	}
 }
 ```    
-You can define a storage key, that will be used for specific data, or just use the general one for everything... your choice.
 
-The added value that this setup gives a developer is to set and get the value of the preference with a predefined type and default value.
+### Preferences can come in all types..
 
-and all just by calling for example:
+The following would create an IntegerPreference with key "integer" and a default value of -10.
+
 ```java
-String value = privateString.get();
+	private IntegerPreference integer = new IntegerPreference("integer", -10);
 ```
-or 
-```java    
-privateString.set("Some other value");
+
+The following would create an StringPreference with key "string" and a default value of "we have no value"
+that would be stored in another file/group called "my-new-storage".
+
+```java
+	private StringPreference string = new StringPreference("string", "we have no value").setStorageGroup("my-new-storage");
 ```
+
+The following would create an BooleanPreference with key "bool" and a default value of "false" the value stored in this pref
+would only be valid till the expiration interval passes after your last set, once expired the entry if queried would be deleted
+from the storage.
+
+```java
+	private BooleanPreference bool = new BooleanPreference("bool", false).setExpires(DateTimeTools.Minute);
+```
+
+The following would create an CustomPreference with key "pref-custom" and a default value of "new HashMap()".
+You can append items to the map and save it as shown bellow.
+
+```java
+	private CustomPreference<HashMap> mapPref = new CustomPreference<>("pref-custom", new HashMap()).setItemType(HashMap.class);
+
+	public void addToMap(String key, String value) {
+		HashMap map = this.mapPref.get();
+		map.put(key, value);
+		this.mapPref.set(map);
+	}
+```
+
+You can also define an EnumPreference, to save enum values...
+
+```java
+	private EnumPreference<TestEnum> enumPref = new EnumPreference<>("pref-enum", TestEnum.class, TestEnum.DefaultValue).setEnumType(TestEnum.class);
+```
+
+The following would delete the file and the content of the respective group provided.
+
+```java
+    getModule(PreferencesModule.class).dropPreferences("my-new-storage");
+```
+
 
 SharedPreferences just got simpler....
+
+[the ModulePack]:
+[this example]: https://github.com/nu-art/cyborg-video-demo/tree/master/tutorials/005-shared-preferences/shared-preferences
+[local-storage]: https://github.com/nu-art/local-storage
+[Best Practices]: other--best-practices

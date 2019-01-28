@@ -1,5 +1,8 @@
 Most problematic issue in Android is the Business Logic management, the lack in the ability to pass instances between Activities
-is a real hole in the design of Android, and this is where Cyborg takes every corner of Android to the next level.
+is a real hole in the design of Android, it forces developers to use limiting design patterns like Singletons and ridicules injection
+framework that forces your code to be further unnecessarily complicated...
+
+This is where Cyborg takes every corner of Android to the next level!
 
 If you had ever tried to use some feature of Android like: track the location of the device, catch networks drop events, develop
 a Bluetooth or NFC based application, integrate ads, use JNI libs, use Google analytics and anything else you might consider,
@@ -7,6 +10,12 @@ together with the vast versions of Android, you'll find out that this requires a
 experienced developers but especially for beginners, and this is where the Modules come in...
 
 Modules encapsulate the your business logic and provide a consistent API for you to use, hiding all the possible overhead and can be accessed from **ANYWHERE** in the code.
+
+**VERY IMPORTANT**
+ * Modules are not native to Android.. there is a [Java library to manage Modules] that Cyborg is using and extending!
+ * There are various pure Java Modules, and various Android specific CyborgModules!
+ * There is a fundamental difference between the two, pure Java Modules knows nothing about Android, and will not be able to communicate with the UI!!
+   You would need an intermediate CyborgModule to convey events to the UI!!
 
 **IMPORTANT:**
  * Your Module **MUST** have only one constructor, **MUST** be free of parameters and its access modifier set as private.
@@ -149,3 +158,5 @@ public class Controller_ModuleBasics
 ```
 
 As [Cyborg can inject the Views and Modules](controllers--overview) members into the controller's instance, we can call the sendEvent method in both ways above.
+
+[Java library to manage Modules]: https://github.com/nu-art/module-manager

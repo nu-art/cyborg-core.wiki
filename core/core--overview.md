@@ -1,8 +1,5 @@
 # Overview
 
-
-
-
 Welcome to the cyborg-core wiki!
 
 Checkout the topics on the side menu and read away...

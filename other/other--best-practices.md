@@ -2,7 +2,8 @@ I would first say that World conventions are always changing... best practices c
 
 My Conventions would bother you, some more than others, but the reason behind every convention is to allow the developer better readability of the code.
 
-* So first and foremost, **customize your IDE color syntaxing**! - it doesn't matter which language you are using.. it is important that you can distinct code elements types in a glimpse.. ([you can find mine here, yes I use white BG](https://github.com/nu-art/dev-tools/tree/master/settings))
+* So first and foremost, **customize your IDE color syntaxing**! - it doesn't matter which language you are using.. it is important that
+you can distinct code elements types in a glimpse.. ([you can find mine here, yes I use white BG](https://github.com/nu-art/dev-tools/tree/master/settings))
 
 * I would prefer to name my classes with their type first and then their function in the app, so for example:
   * A messaging controller would be: **Controller_Messaging**
@@ -26,4 +27,11 @@ VideoModule
 ``` 
 
   For me it is easier to visually distinct the first, also in the search bar I would type **Con** that would give me all the controllers, or **ConM** to better filter.
-  
+
+* Same goes for the layouts and other resources:
+    * A messaging controller would be: **controller__messaging**
+    * A compose message  controller would be: **controller__messaging_compose**
+    * A video controller would be: **controller__video**
+
+# Still work in progress...
+ * Why prefs mostly in Modules
