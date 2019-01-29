@@ -23,28 +23,26 @@ public class Controller_KeyboardStateListener
 		viewId = R.id.ET_Input)
 	private EditText input;
 
-	private boolean keyboardState;
-
 	public Controller_KeyboardStateListener() {
 		super(R.layout.controller__keyboard_state_listener);
 	}
 
 	@Override
 	protected void onResume() {
-		hideKeyboard();
+		onKeyboardVisibilityChanged();
 	}
 
 	@Override
 	public void onClick(View v) {
-		if (keyboardState)
+		if (isKeyboardVisible())
 			hideKeyboard();
 		else
 			showKeyboard();
 	}
 
 	@Override
-	public void onVisibilityChanged(boolean visible) {
-		keyboardState = visible;
+	public void onKeyboardVisibilityChanged() {
+		keyboardState = isKeyboardVisible();
 		state.setText("keyboard is " + (visible ? "visible" : "gone"));
 	}
 }
@@ -52,5 +50,3 @@ public class Controller_KeyboardStateListener
 
 [this example]: https://github.com/nu-art/cyborg-video-demo/tree/master/tutorials/009-common-use-cases/keyboard-state-listener
 [hacked like that]: https://stackoverflow.com/a/18992807/348189
-[Notification_Basic]: https://github.com/nu-art/cyborg-video-demo/blob/master/tutorials/006-notifications-api/notifications-api/src/main/java/com/nu/art/cyborg/tutorial/notificationsApi/Notification_Basic.java
-[Notification example]: https://github.com/nu-art/cyborg-video-demo/tree/master/tutorials/006-notifications-api/notifications-api

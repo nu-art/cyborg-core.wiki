@@ -9,7 +9,10 @@ a Bluetooth or NFC based application, integrate ads, use JNI libs, use Google an
 together with the vast versions of Android, you'll find out that this requires a lot of configuration and is not trivial also for
 experienced developers but especially for beginners, and this is where the Modules come in...
 
-Modules encapsulate the your business logic and provide a consistent API for you to use, hiding all the possible overhead and can be accessed from **ANYWHERE** in the code.
+Modules encapsulate the your business logic and provide a consistent API for you to use, hiding all the possible overhead
+and, just as important, can be accessed from **ANYWHERE** in the code.
+
+You can create any pure Java by extending Module, or an Android module by extending CyborgModule.
 
 **VERY IMPORTANT**
  * Modules are not native to Android.. there is a [Java library to manage Modules] that Cyborg is using and extending!
