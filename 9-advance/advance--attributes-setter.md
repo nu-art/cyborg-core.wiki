@@ -1,3 +1,5 @@
+## Attribute Setter
+
 Defining and setting custom attributes can be hell, Cyborg makes this so much simpler:
 
 We define an interface to accept the attribute value:
@@ -7,19 +9,19 @@ public interface AttributeSetterV1_CustomValueInterface {
 }
 ```
 
-Define a controller that implements that interface: 
+Define a controller that implements that interface:
 ```java
 public class ControllerV1_CustomAttribute
   extends CyborgController
   implements AttributeSetterV1_CustomValueInterface {
-    
+
   @ViewIdentifier(viewId = R.id.AttributeValue)
   TextView attributeValue;
-    
+
   ControllerV1_CustomAttribute() {
     super(R.layout.v1_controller__custom_attribute);
   }
-    
+
   @Override
   public final void setAttributeValue(String value) {
     attributeValue.setText(value);
@@ -31,13 +33,13 @@ Define an attribute setter:
 ```java
 public class AttributeSetterV1_CustomValue
   extends AttributesSetter<AttributeSetterV1_CustomValueInterface> {
-    
+
   private static int[] ids = new int[]{R.styleable.CustomAttribute_example};
-    
+
   public AttributeSetterV1_CustomValue() {
     super(AttributeSetterV1_CustomValueInterface.class, R.styleable.CustomAttribute, ids);
   }
-    
+
   @Override
   protected void setAttribute(AttributeSetterV1_CustomValueInterface instance, TypedArray a, int attr) {
     if (attr == R.styleable.CustomAttribute_example) {
@@ -73,4 +75,4 @@ Layout XML for the controller:
   custom:tag="dasda"/>
 ```
 
-And there you go... encapsulated reusable attributes. 
+And there you go... encapsulated reusable attributes.
