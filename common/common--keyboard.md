@@ -42,9 +42,7 @@ public class Controller_KeyboardStateListener
 
 	@Override
 	public void onKeyboardVisibilityChanged() {
-		keyboardState = isKeyboardVisible();
-		state.setText("keyboard is " + (visible ? "visible" : "gone"));
-	}
+		state.setText("keyboard is " + (isKeyboardVisible() ? "visible" : "gone"));
 }
 ```
 
