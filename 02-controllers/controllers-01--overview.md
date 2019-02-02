@@ -148,9 +148,9 @@ public class Controller_InjectionExample
 **NOTE**: In order to fully access the advantages of Cyborg you will have to use CyborgViews and Controllers instead of where you've used Fragments in the past.
 
 Next:
-[How controllers communicate](controllers-02--communication)
-[Controller and Stateloss](controllers-03--state-loss__)
-[The Stack Controller](controllers-04--the-stack)
+[How controllers communicate](controllers-03--communication)
+[Controller and Stateloss](controllers-04--state-loss__)
+[The Stack Controller](controllers-05--the-stack)
 
 [Module]: modules-01--overview
 [Controller_InjectionExample]: https://github.com/nu-art/cyborg-video-demo/blob/master/tutorials/002-controllers/injection-example/src/main/java/com/nu/art/cyborg/tutorial/injectionExample/Controller_InjectionExample.java

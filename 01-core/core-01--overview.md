@@ -30,5 +30,5 @@ logger api, another example would be the [EventDispatcher] mechanism.
 
 [AttributesSetter]: views-10--attributes-setter_
 [ModulesPack]: modules-02--modules-pack
-[StackController]: controllers-04--the-stack
+[StackController]: controllers-05--the-stack
 [EventDispatcher]: core-20--event-dispatching__

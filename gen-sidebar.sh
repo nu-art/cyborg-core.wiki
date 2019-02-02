@@ -41,6 +41,8 @@ function createSidebar() {
                     firstLine="# NO-INPUT"
                     logWarning "Missing title input for: ${mdFile}"
                 fi
+
+                if [[ "${mdFile}" =~ "__" ]]; then continue; fi
                 append "    * [${firstLine:2}](${mdFile::-3})"
             done
         cd ..
