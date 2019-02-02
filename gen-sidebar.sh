@@ -13,7 +13,7 @@ function getMDFiles() {
 }
 
 function createSidebar() {
-    output=""
+    output="[Home](Home)\n"
     function append() {
         local toAppend=${1}
         output="${output}${toAppend}\n"
