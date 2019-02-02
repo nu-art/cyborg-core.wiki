@@ -38,7 +38,7 @@ function createSidebar() {
         cd ..
     done
 
-    echo -e "${output}" > pah.md
+    echo -e "${output}" > _Sidebar.md
 }
 
 createSidebar

@@ -1,3 +1,5 @@
+# Best Practices
+
 I would first say that World conventions are always changing... best practices change on a whisper of some famous developer or company trying to force their logic onto someone else.
 
 My Conventions would bother you, some more than others, but the reason behind every convention is to allow the developer better readability of the code.

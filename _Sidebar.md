@@ -1,29 +1,40 @@
-1. [Core - Where to start](core--overview)
-    * [Understanding Cyborg](core--understanding-cyborg)
-    * [Create new App](core--new-app)
-    * [Migrate to Cyborg](core--migrate-to-cyborg)
-2. [Controllers](controllers--overview)
-    * [Overview](controllers--overview)
-    * [In your xml](controllers--xml-example)
-    * [Add using code](controllers--code-example)
-    * [Communication](controllers--communication)
-    * [State loss](controllers--state-loss)
-3. [Stack controller](stack--overview)
-    * [Understand the stack](stack--understand-the-stack)
-    * [In your xml](stack--xml-example)
-4. [Modules]()
-    * [Create a new Module]()
-    * [What is a ModulePack]()
-    * [Communication]()
-5. [Views]()
-    * [RecyclerView](views--recycler-view)
-    * [ViewPager](views--view-pager)
-    * [Drawer](views--drawer-view)
-6. [Commons]()
-    * [Splash Screen](common--splash-screen)
-    * [Shared Preferences](common--shared-preferences)
-    * [Notifications](common--notifications)
-    * [Request Permissions](common--request-permissions)
+ * Core
+   * [Overview](core-01--overview)
+   * [New Cyborg App](core-02--new-app)
+   * [Migrating to Cyborg](core-03--migrate-to-cyborg)
+   * [Migrating to Cyborg](core-04--use-custom-activity)
+   * [Fragments to Controllers](core-05--fragments-to-controllers__)
+   * [Singletons to Modules](core-06--singletons-to-modules__)
+ * Controllers
+   * [Controllers - Overview](controllers-01--overview)
+   * [Controllers Communication](controllers-02--communication)
+   * [Controller state loss](controllers-03--state-loss__)
+   * [StackController](controllers-04--the-stack)
+ * Modules
+   * [NO-INPUT](modules-01--overview)
+   * [Module Packs](modules-02--modules-pack)
+ * Views
+   * [RecyclerView](views-01--recycler-view__)
+   * [Drawer View](views-02--drawer-view)
+   * [ViewPager](views-03--view-pager__)
+   * [Attribute Setter](views-10--attributes-setter_)
+ * Android
+   * [NO-INPUT](android-01--CyborgReceiver_)
+   * [NO-INPUT](android-02--CyborgService__)
+ * Cyborg
+   * [Requesting Permissions](cyborg-01--request-permissions)
+   * ["Shared Preferences"](cyborg-02--shared-preferences)
+   * [Notifications](cyborg-03--notifications)
+ * Extras
+   * [Keyboard](extra-01--keyboard)
+   * [Internet Connectivity](extra-02--internet-connectivity)
+ * Examples
+   * [Splash screen](example-01--splash-screen)
+ * Notes
+   * [Useless Activities](note-01--useless-activities)
+   * [Useless Fragments](note-02--useless-fragments)
+   * [Useless Services](note-03--useless-services)
+   * [Useless AsyncTask](note-04--useless-async-task)
+ * Other
+   * [Best Practices](other--best-practices)
 
-
-[Best practices]()
