@@ -6,6 +6,7 @@
     * [Use Custom Activity](core-04--use-custom-activity)
     * [Fragments to Controllers](core-05--fragments-to-controllers__)
     * [Singletons to Modules](core-06--singletons-to-modules__)
+    * [Event Dispatching](core-20--event-dispatching__)
 2. Controllers
     * [Controllers - Overview](controllers-01--overview)
     * [Controllers Communication](controllers-02--communication)

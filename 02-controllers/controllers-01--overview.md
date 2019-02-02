@@ -149,10 +149,10 @@ public class Controller_InjectionExample
 
 Next:
 [How controllers communicate](controllers-02--communication)
-[Controller and Stateloss](controllers-03--state-loss)
+[Controller and Stateloss](controllers-03--state-loss__)
 [The Stack Controller](controllers-04--the-stack)
 
-[Module]: modules--overview
+[Module]: modules-01--overview
 [Controller_InjectionExample]: https://github.com/nu-art/cyborg-video-demo/blob/master/tutorials/002-controllers/injection-example/src/main/java/com/nu/art/cyborg/tutorial/injectionExample/Controller_InjectionExample.java
 [controller__injection_example.xml]: https://github.com/nu-art/cyborg-video-demo/blob/master/tutorials/002-controllers/injection-example/src/main/res/layout/controller__injection_example.xml
 [Activities]: note-01--useless-activities

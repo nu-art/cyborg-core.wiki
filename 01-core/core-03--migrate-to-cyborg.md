@@ -9,5 +9,5 @@ Migrating an application can be a pain... Cyborg makes it simple enough!
  * You would need to understand how to migrate [Singletons into Modules]
 
 [use your own Activity]: core-04--use-custom-activity
-[Fragments into Controllers]: core-05--fragments-to-controllers
-[Singletons into Modules]: core-06--singletons-to-modules
+[Fragments into Controllers]: core-05--fragments-to-controllers__
+[Singletons into Modules]: core-06--singletons-to-modules__

@@ -13,6 +13,9 @@ function getMDFiles() {
 }
 
 function createSidebar() {
+    local allFileFullPaths=()
+    local allFileNames=()
+
     local output="[Home](Home)\n"
     local counter=1
     function append() {
@@ -31,6 +34,8 @@ function createSidebar() {
                 ((counter++))
             fi
             for mdFile in ${files[@]}; do
+                allFileFullPaths+=("./${folder}${mdFile}")
+                allFileNames+=(${mdFile})
                 local firstLine=`cat "${mdFile}" | head -1`
                 if [[ ! "${firstLine}" =~ "# " ]]; then
                     firstLine="# NO-INPUT"
@@ -39,6 +44,31 @@ function createSidebar() {
                 append "    * [${firstLine:2}](${mdFile::-3})"
             done
         cd ..
+    done
+
+    for file in ${allFileFullPaths[@]}; do
+#    echo cat ${file}
+        local links=(`cat ${file} | grep -o '\[.*\]: .*' | sed -E "s/.*: (.*)/\1/"`)
+        local links2=(`cat ${file} | grep -o '\[.*\](.*)' | sed -E "s/.*\((.*)\)/\1/"`)
+        links+=(${links2[@]})
+        local hasBadLinks=
+        for link in ${links[@]}; do
+            if [[ "${link}" =~ "http" ]]; then
+                continue
+            fi
+
+            if [[ "${link}" =~ ".." ]]; then
+                continue
+            fi
+
+            if [[ `contains "${link}.md" "${allFileNames[@]}"` ]]; then
+                continue
+            fi
+
+            if [[ ! "${hasBadLinks}" ]]; then logVerbose; logError "Error in file: ${file}"; fi
+            hasBadLinks=true
+            logDebug " - Found bad wiki ref: ${file} -> ${link}"
+        done
     done
 
     echo -e "${output}" > _Sidebar.md

@@ -91,4 +91,9 @@ public class YourApplication
 **NOTE**: You may or may not have notice that we did not declare any Activity but the application will launch!!
 
 Cyborg has many advantages, amongst the significant ones being that Cyborg practically eliminates
-the need to use of [Activities] or [Fragments], thus launching your application ([unless specified otherwise](core--migrate-to-cyborg)) will be done via Cyborg's default launching activity and will inflate the layout provided in the CyborgConfiguration object!
+the need to use of [Activities] or [Fragments], thus launching your application [unless specified otherwise](core-03--migrate-to-cyborg)
+will be done via Cyborg's default launching activity and will inflate the layout provided in the CyborgConfiguration object!
+
+[unless specified otherwise]: core-03--migrate-to-cyborg
+[Activities]: note-01--useless-activities
+[Fragments]: note-02--useless-fragments

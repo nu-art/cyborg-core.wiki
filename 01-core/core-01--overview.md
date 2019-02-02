@@ -9,8 +9,8 @@ Unlike Android, Cyborg is a REAL **MVVM** framework that consist of three main c
     custom views with custom attributes using the [AttributesSetter].
 
   * (**VM**) Controllers - The Controllers are the heart of your application's UI, each controller manages internally
-    a [CyborgView], and exposes a very convenient API for the most common Android basic functionality that otherwise you
-    would need to re-implement yourself. The [StackController] will replace your previously infamous "FragmentsBackStack",
+    a CyborgView which is a RelativeLayout, and exposes a very convenient API for the most common Android functionality that otherwise would require
+    re-implementing yourself. The [StackController] will replace your previously infamous "FragmentsBackStack",
     and will expose a much friendlier API for more complex operations between UI "Screens".
 
   * (**M**) Modules - The Modules are the heart of your application logic, each module would encapsulate a piece of logic
@@ -28,8 +28,7 @@ logger api, another example would be the [EventDispatcher] mechanism.
 
 
 
-[AttributesSetter]: advance--attributes-setter
-[ModulesPack]: modules--ModulesPack
-[StackController]: stack--overview
-[EventDispatcher]: infra--EventDispatcher
-[CyborgView]: controllers--xml-example
+[AttributesSetter]: views-10--attributes-setter_
+[ModulesPack]: modules-02--modules-pack
+[StackController]: controllers-04--the-stack
+[EventDispatcher]: core-20--event-dispatching__
