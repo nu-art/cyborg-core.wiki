@@ -1,3 +1,5 @@
+# Modules - Overview
+
 Most problematic issue in Android is the Business Logic management, the lack in the ability to pass instances between Activities
 is a real hole in the design of Android, it forces developers to use limiting design patterns like Singletons and ridicules injection
 framework that forces your code to be further unnecessarily complicated...

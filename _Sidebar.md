@@ -1,8 +1,8 @@
  * Core
-   * [Overview](core-01--overview)
+   * [Cyborg - Overview](core-01--overview)
    * [New Cyborg App](core-02--new-app)
    * [Migrating to Cyborg](core-03--migrate-to-cyborg)
-   * [Migrating to Cyborg](core-04--use-custom-activity)
+   * [Use Custom Activity](core-04--use-custom-activity)
    * [Fragments to Controllers](core-05--fragments-to-controllers__)
    * [Singletons to Modules](core-06--singletons-to-modules__)
  * Controllers
@@ -11,7 +11,7 @@
    * [Controller state loss](controllers-03--state-loss__)
    * [StackController](controllers-04--the-stack)
  * Modules
-   * [NO-INPUT](modules-01--overview)
+   * [Modules - Overview](modules-01--overview)
    * [Module Packs](modules-02--modules-pack)
  * Views
    * [RecyclerView](views-01--recycler-view__)
@@ -19,8 +19,8 @@
    * [ViewPager](views-03--view-pager__)
    * [Attribute Setter](views-10--attributes-setter_)
  * Android
-   * [NO-INPUT](android-01--CyborgReceiver_)
-   * [NO-INPUT](android-02--CyborgService__)
+   * [BroadcastReceivers](android-01--CyborgReceiver_)
+   * [Services](android-02--CyborgService__)
  * Cyborg
    * [Requesting Permissions](cyborg-01--request-permissions)
    * ["Shared Preferences"](cyborg-02--shared-preferences)

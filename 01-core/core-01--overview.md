@@ -1,4 +1,4 @@
-# Overview
+# Cyborg - Overview
 
 Cyborg's goal is to simplify Android development. It achieves that mainly by minimizing usage of Android's problematic and partly useless components like Activities,
 Fragments, Services and BroadcastReceivers(This is the only real useful component).

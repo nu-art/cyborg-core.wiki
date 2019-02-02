@@ -1,4 +1,4 @@
-# Migrating to Cyborg
+# Use Custom Activity
 
 Migrating an application can be a pain... Cyborg makes it simple enough!
 

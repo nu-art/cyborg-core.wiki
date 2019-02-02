@@ -8,7 +8,7 @@ function getFolders() {
 }
 
 function getMDFiles() {
-    local files=(`ls -l1 *.md `)
+    local files=(`ls -l1 *.md 2>/dev/null`)
     echo "${files[@]}"
 }
 
@@ -32,6 +32,7 @@ function createSidebar() {
                 local firstLine=`cat "${mdFile}" | head -1`
                 if [[ ! "${firstLine}" =~ "# " ]]; then
                     firstLine="# NO-INPUT"
+                    logWarning "Missing title input for: ${mdFile}"
                 fi
                 append "   * [${firstLine:2}](${mdFile::-3})"
             done
