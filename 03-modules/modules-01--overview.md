@@ -59,7 +59,7 @@ public class Module_Analytics
 }
 ```
 
-In order to add and configure the above module we will need a [ModulesPack](modules-ModulesPack):
+In order to add and configure the above module we will need a [ModulesPack]:
 
 ```java
 @SuppressWarnings("unchecked")
@@ -160,6 +160,8 @@ public class Controller_ModuleBasics
 }
 ```
 
-As [Cyborg can inject the Views and Modules](controllers--overview) members into the controller's instance, we can call the sendEvent method in both ways above.
+As [Cyborg can inject the Views and Modules] members into the controller's instance, we can call the sendEvent method in both ways above.
 
+[Cyborg can inject the Views and Modules]: controllers-01--overview
 [Java library to manage Modules]: https://github.com/nu-art/module-manager
+[ModulesPack]: modules-02--modules-pack

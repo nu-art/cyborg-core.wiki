@@ -1,4 +1,6 @@
-The result of the redundancy of Activities and Fragments is the **CyborgController** our ViewModel,
+# Controllers - Overview
+
+The result of the redundancy of [Activities] and [Fragments] is the **CyborgController** our ViewModel,
 in the weird Android framework with bizarre MVC, the controller provides some structure. The lifecycle of the
 controller matches the one of its containing Activity, and it intermediate between the modules and the UI views.
 
@@ -142,6 +144,16 @@ public class Controller_InjectionExample
 }
 ```
 
+
+**NOTE**: In order to fully access the advantages of Cyborg you will have to use CyborgViews and Controllers instead of where you've used Fragments in the past.
+
+Next:
+[How controllers communicate](controllers-02--communication)
+[Controller and Stateloss](controllers-03--state-loss)
+[The Stack Controller](controllers-04--the-stack)
+
 [Module]: modules--overview
 [Controller_InjectionExample]: https://github.com/nu-art/cyborg-video-demo/blob/master/tutorials/002-controllers/injection-example/src/main/java/com/nu/art/cyborg/tutorial/injectionExample/Controller_InjectionExample.java
 [controller__injection_example.xml]: https://github.com/nu-art/cyborg-video-demo/blob/master/tutorials/002-controllers/injection-example/src/main/res/layout/controller__injection_example.xml
+[Activities]: note-01--useless-activities
+[Fragments]: note-02--useless-fragments

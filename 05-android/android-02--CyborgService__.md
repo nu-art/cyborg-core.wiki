@@ -7,6 +7,7 @@ Any action you would like to perform can be simply and even preferably be execut
 So use services to keep your application alive, or for aidl, just do yourself a favor and create a module to handle any action you want to perform.
 
 An example for a foreground service:
+
 ```java
 public class MyForegroundService extends ApplicationService {}
 ```

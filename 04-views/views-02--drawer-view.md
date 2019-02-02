@@ -1,6 +1,6 @@
 # Drawer View
 
-If you have read about [controllers](controllers--overview) then this should make perfect sense.
+If you have read about [controllers] then this should make perfect sense.
 We use [this example] as reference.
 
 The real magic happens in the **[cyborgview__root.xml](https://github.com/nu-art/cyborg-video-demo/blob/master/tutorials/007-adapter-based-views/drawer-view/src/main/res/layout/cyborgview__root.xml)**:
@@ -39,3 +39,4 @@ The **Controller_Menu** would be the left drawer.
 And that is about it :)
 
 [this example]: https://github.com/nu-art/cyborg-video-demo/tree/master/tutorials/007-adapter-based-views/drawer-view
+[controllers]: controllers-01--overview

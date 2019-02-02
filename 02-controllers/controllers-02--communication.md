@@ -1,4 +1,4 @@
-## Controllers Communication
+# Controllers Communication
 
 To understand why Controllers need to communicate we need to understand the possible hierarchies of Controllers.
 
