@@ -45,3 +45,4 @@ You can learn more about these with [Controllers State loss] wiki.
 [injectController]: controllers-20--injecting-dynamically__
 [Controllers Overview]: controllers-01--overview
 [Controllers State loss]: controllers-04--state-loss__
+[canExecute]: controllers-21--can-execute__

@@ -17,7 +17,7 @@ and, just as important, can be accessed from **ANYWHERE** in the code.
 You can create any pure Java by extending Module, or an Android module by extending CyborgModule.
 
 **VERY IMPORTANT**
- * Modules are not native to Android.. there is a [Java library to manage Modules] that Cyborg is using and extending!
+ * Modules are not native to Cyborg.. there is a [Pure Java library to manage Modules] that Cyborg is extending and using!
  * There are various pure Java Modules, and various Android specific CyborgModules!
  * There is a fundamental difference between the two, pure Java Modules knows nothing about Android, and will not be able to communicate with the UI!!
    You would need an intermediate CyborgModule to convey events to the UI!!
@@ -26,7 +26,7 @@ You can create any pure Java by extending Module, or an Android module by extend
  * Your Module **MUST** have only one constructor, **MUST** be free of parameters and its access modifier set as private.
  * You **MUST NEVER** instantiate a Module explicitly, e.g. don't EVER call **new MyModule()**.
 
-We will use the [003-modules-basic](https://github.com/nu-art/cyborg-video-demo/tree/master/tutorials/003-module-basics) as reference:
+We will use the [003-modules-basic] as reference:
 
 Let's define a very VERY **VERY** simple analytics module:
 
@@ -165,5 +165,6 @@ public class Controller_ModuleBasics
 As [Cyborg can inject the Views and Modules] members into the controller's instance, we can call the sendEvent method in both ways above.
 
 [Cyborg can inject the Views and Modules]: controllers-01--overview
-[Java library to manage Modules]: https://github.com/nu-art/module-manager
+[Pure Java library to manage Modules]: https://github.com/nu-art/module-manager
 [ModulesPack]: modules-02--modules-pack
+[003-modules-basic]: https://github.com/nu-art/cyborg-video-demo/tree/master/tutorials/003-module-basics
