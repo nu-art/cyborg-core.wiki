@@ -13,7 +13,8 @@ function getMDFiles() {
 }
 
 function createSidebar() {
-    output="[Home](Home)\n"
+    local output="[Home](Home)\n"
+    local counter=1
     function append() {
         local toAppend=${1}
         output="${output}${toAppend}\n"
@@ -26,7 +27,8 @@ function createSidebar() {
         cd "${folder}"
             local files=(`getMDFiles`)
             if (( "${#files}" > 0 )); then
-                append " * ${_folder^}"
+                append "${counter}. ${_folder^}"
+                ((counter++))
             fi
             for mdFile in ${files[@]}; do
                 local firstLine=`cat "${mdFile}" | head -1`
@@ -34,7 +36,7 @@ function createSidebar() {
                     firstLine="# NO-INPUT"
                     logWarning "Missing title input for: ${mdFile}"
                 fi
-                append "   * [${firstLine:2}](${mdFile::-3})"
+                append "    * [${firstLine:2}](${mdFile::-3})"
             done
         cd ..
     done
