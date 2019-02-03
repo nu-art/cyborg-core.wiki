@@ -122,7 +122,6 @@ The following would delete the file and the content of the respective group prov
 
 SharedPreferences just got simpler....
 
-[the ModulePack]:
 [this example]: https://github.com/nu-art/cyborg-video-demo/tree/master/tutorials/005-shared-preferences/shared-preferences
 [local-storage]: https://github.com/nu-art/local-storage
 [Best Practices]: other--best-practices

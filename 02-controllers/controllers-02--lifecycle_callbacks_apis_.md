@@ -16,7 +16,6 @@ they are used for a more complex behavior:
 
  * onPreSaveState
  * onPostRestoredState
- * onReady
 
 You can learn more about these with [Controllers State loss] wiki.
 

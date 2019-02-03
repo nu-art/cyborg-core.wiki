@@ -54,7 +54,7 @@ public class Controller_InjectionExample
     ...
 
 	@ViewIdentifier(
-		viewIds = {
+		viewId = {
 			R.id.View2,
 			R.id.View3
 		},
