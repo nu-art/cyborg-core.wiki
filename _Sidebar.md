@@ -14,7 +14,7 @@
     * [Modules - Overview](modules-01--overview)
     * [Module Packs](modules-02--modules-pack)
 4. Views
-    * [Drawer View](views-02--drawer-view)
+    * [Drawer View](views-01--drawer-view)
     * [Attribute Setter](views-10--attributes-setter_)
 5. Android
     * [BroadcastReceivers](android-01--CyborgReceiver_)

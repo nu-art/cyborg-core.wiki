@@ -37,9 +37,9 @@ You can learn more about these with [Controllers State loss] wiki.
  * [setupSpinner] - Will assist in creating a Spinner.
 
 
-[setupRecycler]: views-01--recycler-view__
-[setupViewPager]: views-03--view-pager__
-[setupSpinner]: views-04--spinner__
+[setupRecycler]: views-03--recycler-view__
+[setupViewPager]: views-04--view-pager__
+[setupSpinner]: views-05--spinner__
 [getStack]: controllers-22--get-stack__
 [injectController]: controllers-20--injecting-dynamically__
 [Controllers Overview]: controllers-01--overview
