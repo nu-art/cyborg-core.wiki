@@ -101,7 +101,7 @@ public class Application_ModuleBasics
 		super.onCreate();
 
 		// Providing the first layout to preset once the application launches.
-		CyborgBuilder.startCyborg(new CyborgConfiguration(this, R.layout.cyborgview__module_basics, ModulePack_Basics.class));
+		CyborgBuilder.startCyborg(new CyborgConfiguration(this).setLaunchConfiguration(R.layout.cyborgview__module_basics).setModulesPacks(ModulePack_Basics.class));
 	}
 }
 ```

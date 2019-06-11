@@ -79,10 +79,10 @@ public class YourApplication
     CyborgBuilder.startCyborg(new CyborgConfiguration(this));
     
     // Providing the first layout to preset once the application launches.
-    CyborgBuilder.startCyborg(new CyborgConfiguration(this, R.layout.first_layout_to_display));
+    CyborgBuilder.startCyborg(new CyborgConfiguration(this).setLaunchConfiguration(R.layout.first_layout_to_display));
     
     // Cyborg allows you to define a name for each of your screens, it can be useful with analytics.
-    CyborgBuilder.startCyborg(new CyborgConfiguration(this, R.layout.first_layout_to_display,"Screen Name"));
+    CyborgBuilder.startCyborg(new CyborgConfiguration(this).setLaunchConfiguration(R.layout.first_layout_to_display,"Screen Name"));
   }
 }
 ```

@@ -75,7 +75,7 @@ public class Application_SplashScreen
 	@SuppressWarnings("unchecked")
 	public void onCreate() {
 		super.onCreate();
-		CyborgBuilder.startCyborg(new CyborgConfiguration(this, R.layout.cyborgview__root));
+		CyborgBuilder.startCyborg(new CyborgConfiguration(this).setLaunchConfiguration(R.layout.cyborgview__root));
 	}
 }
 ```
