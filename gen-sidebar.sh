@@ -3,12 +3,12 @@
 source ./../dev-tools/scripts/_core-tools/_source.sh
 
 function getFolders() {
-    local folders=(`ls -l1 -d */ `)
+    local folders=($(ls -l1 -d */ ))
     echo "${folders[@]}"
 }
 
 function getMDFiles() {
-    local files=(`ls -l1 *.md 2>/dev/null`)
+    local files=($(ls -l1 *.md 2>/dev/null))
     echo "${files[@]}"
 }
 
@@ -24,19 +24,19 @@ function createSidebar() {
     }
 
     local folders=(`getFolders`)
-    for folder in ${folders[@]}; do
-        local _folder=`echo "${folder}" | sed -E "s/[0-9]+-(.*)/\1/"`
+    for folder in "${folders[@]}"; do
+        local _folder=$(echo "${folder}" | sed -E "s/[0-9]+-(.*)/\1/")
         _folder="${_folder::-1}"
-        cd "${folder}"
-            local files=(`getMDFiles`)
+        _cd "${folder}"
+            local files=($(getMDFiles))
             if (( "${#files}" > 0 )); then
                 append "${counter}. ${_folder^}"
                 ((counter++))
             fi
-            for mdFile in ${files[@]}; do
+            for mdFile in "${files[@]}"; do
                 allFileFullPaths+=("./${folder}${mdFile}")
-                allFileNames+=(${mdFile})
-                local firstLine=`cat "${mdFile}" | head -1`
+                allFileNames+=("${mdFile}")
+                local firstLine=$(cat "${mdFile}" | head -1)
                 if [[ ! "${firstLine}" =~ "# " ]]; then
                     firstLine="# NO-INPUT"
                     logWarning "Missing title input for: ${mdFile}"
@@ -48,22 +48,22 @@ function createSidebar() {
         cd ..
     done
 
-    for file in ${allFileFullPaths[@]}; do
+    for file in "${allFileFullPaths[@]}"; do
 #    echo cat ${file}
-        local links=(`cat ${file} | grep -o '\[.*\]: .*' | sed -E "s/.*: (.*)/\1/"`)
-        local links2=(`cat ${file} | grep -o '\[.*\](.*)' | sed -E "s/.*\((.*)\)/\1/"`)
-        links+=(${links2[@]})
+        local links=($(cat ${file} | grep -o '\[.*\]: .*' | sed -E "s/.*: (.*)/\1/"))
+        local links2=($(cat ${file} | grep -o '\[.*\](.*)' | sed -E "s/.*\((.*)\)/\1/"))
+        links+=("${links2[@]}")
         local hasBadLinks=
-        for link in ${links[@]}; do
+        for link in "${links[@]}"; do
             if [[ "${link}" =~ "http" ]]; then
                 continue
             fi
 
-            if [[ "${link}" =~ ".." ]]; then
+            if [[ "${link}" =~ .. ]]; then
                 continue
             fi
 
-            if [[ `contains "${link}.md" "${allFileNames[@]}"` ]]; then
+            if [[ $(contains "${link}.md" "${allFileNames[@]}") ]]; then
                 continue
             fi
 
